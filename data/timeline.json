@@ -15,7 +15,8 @@
   "2022": "오프라인 활동 재개",
   "2023": "공생계3.0을 준비하다",
   "2024": "공생계3.0의 시작",
-  "2025": "다양한 활동을 시도하다"
+  "2025": "다양한 활동을 시도하다",
+  "2026": "AI와 함께, 기록의 방식이 바뀌다"
  },
  "events": [
   {
@@ -1242,6 +1243,97 @@
    "category": "교육",
    "title": "[공생계 공모전] ‘채움’ 공모 공고",
    "highlight": false
+  },
+  {
+   "date": "2026-01-07",
+   "year": 2026,
+   "category": "교육",
+   "title": "프롬프트(취업준비 프로그램) 3기 개강",
+   "highlight": false
+  },
+  {
+   "date": "2026-02-02",
+   "year": 2026,
+   "category": "교육",
+   "title": "포트폴리오 공모전 '채움' 수상작 발표(수상 5인)",
+   "highlight": false
+  },
+  {
+   "date": "2026-02-18",
+   "year": 2026,
+   "category": "활동",
+   "title": "2026년 카페스텝 모집",
+   "highlight": false
+  },
+  {
+   "date": "2026-02-19",
+   "year": 2026,
+   "category": "교육",
+   "title": "프롬프트 3기 종료(6주차 후기)",
+   "highlight": false
+  },
+  {
+   "date": "2026-05-14",
+   "year": 2026,
+   "category": "회원",
+   "title": "21,000번째 가입 멤버 이벤트",
+   "highlight": true
+  },
+  {
+   "date": "2026-06-19",
+   "year": 2026,
+   "category": "모임",
+   "title": "월드컵 이벤트 실시(06.25 결과 발표)",
+   "highlight": false
+  },
+  {
+   "date": "2026-07-31",
+   "year": 2026,
+   "category": "활동",
+   "title": "티키타카페 선정(08.05 게시판 신설)",
+   "highlight": false
+  },
+  {
+   "date": "2026-10-22",
+   "year": 2026,
+   "category": "교육",
+   "title": "프롬프트 4기 사전 공지",
+   "highlight": false
+  },
+  {
+   "date": "2026-11-23",
+   "year": 2026,
+   "category": "교육",
+   "title": "프롬프트 4기 신청 접수 시작",
+   "highlight": false
+  },
+  {
+   "date": "2026-12-14",
+   "year": 2026,
+   "category": "교육",
+   "title": "프롬프트 4기 추가모집 안내",
+   "highlight": false
+  },
+  {
+   "date": "2026-12-15",
+   "year": 2026,
+   "category": "활동",
+   "title": "AI 활용 실태 설문 실시",
+   "highlight": false
+  },
+  {
+   "date": "2026-12-19",
+   "year": 2026,
+   "category": "활동",
+   "title": "AI 설문 결과 발표(응답 95명)",
+   "highlight": true
+  },
+  {
+   "date": "2026-12-21",
+   "year": 2026,
+   "category": "활동",
+   "title": "연혁글 HTML 방식 전환, 회원 21,505명",
+   "highlight": true
   }
  ]
 }
