@@ -6,7 +6,7 @@
 
 ## 구성
 - `index.html` — 연혁 페이지 본체 (단일 파일, 외부 의존성 없음)
-- `data/timeline.csv`, `data/timeline.json` — 연표 데이터 (2010–2025, 175건)
+- `data/timeline.csv`, `data/timeline.json` — 연표 데이터 (2010–2026, 188건)
 - `docs/cafe-post.md` — 카페 요약글 초안
 
 ## 매년 갱신 방법
